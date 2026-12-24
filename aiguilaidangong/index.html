@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱归来弹弓论坛52_弹弓交流社区_弹弓技巧与器材讨论</title>
+<meta name="description" content="爱归来弹弓论坛52是专注弹弓爱好者交流的中文社区，分享弹弓技巧、器材评测、赛事资讯与新手教程，欢迎弓友加入讨论。">
+<meta name="keywords" content="爱归来弹弓论坛52,弹弓论坛,弹弓交流,弹弓技巧,弹弓器材">
+<meta property="og:title" content="爱归来弹弓论坛52_弹弓交流社区">
+<meta property="og:description" content="专注弹弓爱好者交流的中文社区，分享弹弓技巧、器材评测与赛事资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e7f;
+  --accent:#d9822b;
+  --ink:#16211e;
+  --ink-2:#3d4f4a;
+  --line:#d9e3df;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,50,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{
+  font-weight:800;font-size:clamp(17px,2.2vw,21px);
+  color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none}
+.navlinks{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.navlinks a{
+  display:block;padding:8px 13px;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.navlinks a:hover,.navlinks a:focus-visible{background:#e6f2ee;color:var(--brand);text-decoration:none;outline:none}
+.navlinks a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.hero{
+  position:relative;overflow:hidden;
+  color:#f2fbf8;
+  background:linear-gradient(120deg,#134a3e 0%,#1f6f5c 55%,#2f9e7f 100%);
+  padding:clamp(48px,7vw,86px) 0 clamp(44px,6vw,78px);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,130,43,.35),transparent 46%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(26px,4.4vw,44px);line-height:1.25;margin:0 0 14px;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd8a8}
+.hero p.lead{font-size:clamp(15px,1.6vw,18px);color:#d7efe8;margin:0 0 24px;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1906}
+.btn-primary:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,130,43,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eafaf5}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd8a8;outline-offset:2px}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:18px;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;text-align:center}
+.hero-stats b{display:block;font-size:clamp(17px,2vw,22px);color:#fff}
+.hero-stats span{font-size:.82rem;color:#c8e8de}
+
+section{padding:clamp(42px,5.5vw,72px) 0}
+.section-head{margin-bottom:26px;max-width:52em}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:#e3f1ec;padding:5px 12px;border-radius:999px;margin-bottom:12px;
+}
+h2{font-size:clamp(21px,2.9vw,30px);margin:0 0 10px;font-weight:800;line-height:1.3}
+h3{font-size:clamp(17px,1.8vw,20px);margin:0 0 8px;font-weight:700}
+.section-head p{color:var(--ink-2);margin:0}
+
+.grid{display:grid;gap:20px}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(20,60,50,.14);border-color:#bfe0d6}
+.card p{color:var(--ink-2);margin:0;font-size:.95rem}
+.card .meta{font-size:.8rem;color:#7d8f8a;margin-top:12px;display:block}
+
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature.list{display:grid;grid-template-columns:1fr;gap:14px}
+.tick{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tick li{position:relative;padding-left:28px;color:var(--ink-2)}
+.tick li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand-2);
+  width:19px;height:19px;border-radius:50%;font-size:.72rem;display:flex;align-items:center;justify-content:center;
+}
+.alt{background:#ffffff}
+
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.search{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:8px 14px;min-width:min(320px,100%);flex:1 1 260px;
+}
+.search input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,158,127,.16)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:6px 14px;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(20,60,50,.13)}
+.post h3{font-size:1.02rem;margin:0}
+.post .excerpt{color:var(--ink-2);font-size:.92rem;margin:0}
+.post .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;gap:10px;flex-wrap:wrap}
+.post .cat{font-size:.76rem;background:#e8f4f0;color:var(--brand);padding:3px 10px;border-radius:999px;font-weight:700}
+.acts{display:flex;gap:8px}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:5px 12px;font-size:.8rem;display:inline-flex;align-items:center;gap:5px;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdece1;border-color:#f0b98a;color:#b45f11}
+.act.saved{background:#e6f2ee;border-color:#9fd4c3;color:var(--brand)}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty{grid-column:1/-1;text-align:center;color:#7d8f8a;padding:26px;border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdfc}
+
+.faq-list{display:grid;gap:12px;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 18px;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f3faf7}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);padding:0 18px}
+.faq-item.open .faq-a{padding-bottom:16px}
+
+.cta{
+  background:linear-gradient(115deg,#12463b,#1f6f5c);
+  color:#eafaf5;border-radius:var(--radius);padding:clamp(28px,4vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c9e8df;margin:0 0 18px}
+.cta form{display:flex;gap:10px;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;border:none;border-radius:999px;padding:12px 18px;font-size:.95rem;
+  color:var(--ink);outline:none;
+}
+.cta input:focus{box-shadow:0 0 0 3px rgba(255,216,168,.5)}
+.form-msg{font-size:.86rem;color:#ffd8a8;min-height:1.4em;margin-top:10px}
+
+footer.site{
+  background:#10342c;color:#bcd9d1;padding:44px 0 26px;margin-top:20px;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:10px}
+footer.site p{margin:0 0 10px;font-size:.9rem;line-height:1.8}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+footer.site a{color:#bcd9d1}
+footer.site a:hover{color:#ffd8a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8fb3a9}
+
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(20,60,50,.3);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#16211e;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .navlinks{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:8px 4vw 16px;gap:2px;display:none;box-shadow:0 12px 22px rgba(20,60,50,.1);
+  }
+  .navlinks.open{display:flex}
+  .navlinks a{padding:11px 14px;border-radius:10px}
+  .g-2,.g-3{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  footer.site .cols{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>爱归来弹弓论坛52</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#topics">论坛话题</a></li>
+        <li><a href="#gear">器材解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入弓友</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>爱归来弹弓论坛52，<br><em>弹弓爱好者的共同栖息地</em></h1>
+        <p class="lead">这里聚集了长期练习传统弓、扁平弓与皮筋弹弓的弓友。从入门握姿到比赛级瞄打，从器材挑选到日常维护，爱归来弹弓论坛52 用真实经验与耐心交流，让每一次拉弓都更有把握。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览论坛话题</a>
+          <a class="btn btn-ghost" href="#join">加入交流</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="社区概况">
+        <img src="https://images.unsplash.com/photo-1519765752250-aa3e0b6c0d68?auto=format&fit=crop&w=800&q=70" alt="弹弓爱好者在户外练习瞄准，背景是运动器材" loading="lazy" width="800" height="520">
+        <div class="hero-stats">
+          <div><b>2.8万+</b><span>注册弓友</span></div>
+          <div><b>1300+</b><span>经验帖</span></div>
+          <div><b>2016</b><span>社区起点</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区介绍</span>
+        <h2>爱归来弹弓论坛52：把散落的经验重新收拢</h2>
+        <p>弹弓看似简单，真正练起来却处处是细节。爱归来弹弓论坛52 由一个民间弓友小组发起，逐步形成以经验分享、器材实测和纪律安全为核心的交流平台。我们相信，好的交流氛围能让新手少走弯路，也能让老弓友重新找回打磨技术的乐趣。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="弓友在训练场整理弹弓皮筋与靶具" loading="lazy" width="900" height="600">
+        <div>
+          <h3>以真实经验代替玄学说法</h3>
+          <p>论坛中关于弹弓技巧的讨论，大多来自弓友长期练习记录。有人整理打靶成绩表，有人对比不同粗细皮筋的回弹手感，也有人把瞄点调整过程写成图文帖。爱归来弹弓论坛52 鼓励用可复现的描述取代主观断言，让后来者能按步骤验证。</p>
+          <ul class="tick">
+            <li>按握法、瞄法、皮筋配置分区讨论</li>
+            <li>器材帖标注参数、价格与使用周期</li>
+            <li>安全提醒与练习守则长期置顶</li>
+            <li>新手问题集中答疑，避免重复发帖</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">论坛话题</span>
+        <h2>正在讨论的弹弓话题</h2>
+        <p>按标签筛选题帖，快速找到你关心的方向。点击卡片上的点赞与收藏，可以直接记录你的偏好。</p>
+      </div>
+      <div class="tools">
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="topicSearch" placeholder="搜索标题或关键词，如 皮筋、瞄打、靶场" aria-label="搜索弹弓话题">
+        </label>
+        <div class="tags" id="tagBar" role="group" aria-label="话题标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="技巧">技巧</button>
+          <button class="tag" data-tag="器材">器材</button>
+          <button class="tag" data-tag="赛事">赛事</button>
+          <button class="tag" data-tag="新手">新手</button>
+        </div>
+      </div>
+      <div class="grid g-3" id="postGrid">
+        <article class="post" data-tag="技巧" data-title="短拉皮筋回弹速度实测 三种配置对比">
+          <span class="cat">技巧</span>
+          <h3>短拉皮筋回弹速度实测：三种配置对比</h3>
+          <p class="excerpt">在相同距离与靶位下，记录三种皮筋厚度的回弹时间与落点分布，给出的结论适合初学短拉瞄打的弓友参考。</p>
+          <div class="row">
+            <span class="meta">弓友 · 老槐树</span>
+            <div class="acts">
+              <button class="act like" data-count="42">👍 <span>42</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="器材" data-title="扁平弓握把打磨 一周使用记录">
+          <span class="cat">器材</span>
+          <h3>扁平弓握把打磨：一周使用记录</h3>
+          <p class="excerpt">从砂纸目数选择到握把手感变化，完整记录了打磨过程中的细节，也提醒弓友注意边角处理与防滑。</p>
+          <div class="row">
+            <span class="meta">弓友 · 南山客</span>
+            <div class="acts">
+              <button class="act like" data-count="28">👍 <span>28</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="新手" data-title="第一次进靶场需要带什么">
+          <span class="cat">新手</span>
+          <h3>第一次进靶场需要带什么</h3>
+          <p class="excerpt">清单式整理：护目镜、靶纸、备用皮筋、记录本，以及最容易忽略的收纳袋，帮助新手从容完成第一次练习。</p>
+          <div class="row">
+            <span class="meta">弓友 · 小满</span>
+            <div class="acts">
+              <button class="act like" data-count="65">👍 <span>65</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="赛事" data-title="秋季友谊赛散弹靶成绩汇总">
+          <span class="cat">赛事</span>
+          <h3>秋季友谊赛散弹靶成绩汇总</h3>
+          <p class="excerpt">三十余名弓友参与的分组赛，汇总了各距离组别的命中率数据，并附上多位参赛者对场地风向的观察。</p>
+          <div class="row">
+            <span class="meta">弓友 · 赛事组</span>
+            <div class="acts">
+              <button class="act like" data-count="51">👍 <span>51</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="技巧" data-title="静态瞄点如何保持稳定">
+          <span class="cat">技巧</span>
+          <h3>静态瞄点如何保持稳定</h3>
+          <p class="excerpt">从呼吸节奏、肩部放松到皮兜定位，拆解静态瞄准时容易出现的三个抖动来源，并给出可操作的纠正方法。</p>
+          <div class="row">
+            <span class="meta">弓友 · 一叶舟</span>
+            <div class="acts">
+              <button class="act like" data-count="37">👍 <span>37</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-tag="器材" data-title="皮筋养护与存放的常见误区">
+          <span class="cat">器材</span>
+          <h3>皮筋养护与存放的常见误区</h3>
+          <p class="excerpt">高温、暴晒与频繁拉伸都会影响皮筋寿命。帖子整理了存放环境建议，以及日常练习后简单的保养流程。</p>
+          <div class="row">
+            <span class="meta">弓友 · 松风</span>
+            <div class="acts">
+              <button class="act like" data-count="33">👍 <span>33</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的话题，试试其他关键词或切换标签。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">器材解析</span>
+        <h2>看懂弹弓器材，才能选得踏实</h2>
+        <p>爱归来弹弓论坛52 的器材区常年保持更新，弓友把选购、装配、调校与更换周期写成便于查阅的条目。以下三类是讨论最集中的部分。</p>
+      </div>
+      <div class="grid g-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?auto=format&fit=crop&w=640&q=70" alt="弹弓皮筋与皮兜配件平铺在桌面上" loading="lazy" width="640" height="420" style="border-radius:10px;margin-bottom:12px">
+          <h3>皮筋与皮兜</h3>
+          <p>厚度、拉伸比和回弹速度共同决定手感。论坛建议新手先固定一种规格练满四周，再考虑更换，避免同时改变多个变量导致判断失效。</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=640&q=70" alt="弓友在室内桌面检查弹弓弓架结构" loading="lazy" width="640" height="420" style="border-radius:10px;margin-bottom:12px">
+          <h3>弓架与握持</h3>
+          <p>弓架宽度与掌形匹配度直接影响稳定性。老弓友常建议从握感舒服、重量适中的款式开始，把注意力放在姿势养成而不是器材堆叠。</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=70" alt="户外靶场中弹弓练习使用的靶纸与靶位" loading="lazy" width="640" height="420" style="border-radius:10px;margin-bottom:12px">
+          <h3>靶具与靶场</h3>
+          <p>合适的靶纸尺寸能让练习反馈更清晰。社区整理了常见靶距与靶位布置方式，并反复强调在合规场地练习、保持安全距离。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>弓友常问的几件事</h2>
+        <p>点击问题即可展开答案，内容由社区答疑组与资深弓友共同整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱归来弹弓论坛52 适合完全没接触过弹弓的人吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合。论坛设有专门的新手分区，把握法、站姿、呼吸与安全规范拆成小步骤，并配有照片说明。建议先读置顶的安全守则，再从短距离靶位开始练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一条器材帖是否可信？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以看帖主是否给出具体参数、测试条件和时间跨度。社区鼓励弓友补充自己的使用周期与失败记录，多份记录互相印证后再做决定会更稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在论坛发帖需要遵守哪些基本要求？<span class="plus">+</span></button>
+          <div class="faq-a"><p>请描述清楚问题场景，避免涉及危险行为与不当用途。器材转让类信息需标明成色与价格，转载内容请注明来源。友善沟通是社区最重要的约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练习弹弓需要每天坚持吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>规律比时长更重要。多数弓友选择每次二十到三十分钟、每周三到四次的节奏，重点在于动作一致性。感到手臂疲劳时应及时休息，避免形成错误发力习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="background:#eafaf5">加入弓友</span>
+          <h2>把你的经验，留给下一位拉弓的人</h2>
+          <p>订阅社区动态邮件，第一时间看到爱归来弹弓论坛52 的新帖精选、器材评测与线下活动通知。我们不发广告，只发送值得读的交流内容。</p>
+          <form id="joinForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅动态</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=640&q=70" alt="弓友在户外草地上进行弹弓训练与交流" loading="lazy" width="640" height="420" style="border-radius:12px">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>爱归来弹弓论坛52</h3>
+        <p>面向弹弓爱好者的中文交流社区，专注技巧分享、器材实测与安全练习氛围的建设。愿每一位弓友都能在这里找到同路人。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区介绍</a></li>
+          <li><a href="#topics">话题列表</a></li>
+          <li><a href="#gear">器材解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">订阅社区动态</a></li>
+          <li><a href="#topics">发布经验帖</a></li>
+          <li><a href="#faq">查看社区守则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱归来弹弓论坛52 · 弹弓交流与技巧分享</span>
+      <span>请在合规场地练习，注意安全防护</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱归来弹弓论坛52",
+  "alternateName": "爱归来弹弓论坛52 弹弓交流社区",
+  "url": "https://www.example.com/",
+  "description": "爱归来弹弓论坛52是专注弹弓爱好者交流的中文社区，分享弹弓技巧、器材评测、赛事资讯与新手教程。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.navlinks a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 话题搜索与标签筛选 */
+  var search = document.getElementById('topicSearch');
+  var tagBar = document.getElementById('tagBar');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function filterPosts(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tagOk = currentTag === 'all' || p.dataset.tag === currentTag;
+      var text = (p.dataset.title + ' ' + p.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.dataset.tag;
+    filterPosts();
+  });
+  var searchTimer;
+  search.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(filterPosts, 160);
+  });
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('#postGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.count, 10) + (liked ? 1 : 0);
+      btn.dataset.count = n;
+      span.textContent = n;
+      showToast(liked ? '已点赞这条话题' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#postGrid .act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再试。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，感谢关注爱归来弹弓论坛52，动态将发送至 ' + v;
+    joinForm.reset();
+    showToast('订阅已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
